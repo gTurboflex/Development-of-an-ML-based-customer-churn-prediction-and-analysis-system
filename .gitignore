@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment & secrets
+.env
+.env.*
+
+# Generated ML runs, artifacts, databases, and raw datasets
+Churn_Repeated_5seeds/
+*.joblib
+*.db
+*.sqlite3
+WA_Fn-UseC_-Telco-Customer-Churn.csv
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
